@@ -18,11 +18,5 @@ Thumbs.db
 .idea/
 .vscode/
 
-# Exclude AI agent files, archives & report documents
-AGENTS.md
-CLAUDE.md
-.agents/
-.claude/
-*.docx
-*.pdf
+# Archives & temporary files
 *.zip
